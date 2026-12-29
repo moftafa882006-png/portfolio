@@ -1,6 +1,14 @@
 (function () {
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    /* Language switch: remember the choice so the next visit lands in the same language. */
+    var langLinks = document.querySelectorAll('[data-lang-link]');
+    Array.prototype.forEach.call(langLinks, function (link) {
+        link.addEventListener('click', function () {
+            try { localStorage.setItem('dev-lang', link.getAttribute('data-lang-link')); } catch (e) {}
+        });
+    });
+
     /* Scroll reveal: only what sits below the fold is armed, so the page never hides content it cannot bring back. */
     var items = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window && !reduce) {

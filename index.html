@@ -7,6 +7,8 @@
 <meta name="description" content="Dev designs and builds ordering sites, cashier screens, dashboards and stock systems for shops and small teams in Egypt. Interface, database and everything in between.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="https://moftafa882006-png.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://moftafa882006-png.github.io/portfolio/">
+<link rel="alternate" hreflang="ar" href="https://moftafa882006-png.github.io/portfolio/ar/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Devial Ashraf">
 <meta property="og:title" content="Devial Ashraf / Websites that work like software">
@@ -19,6 +21,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23f1eee6' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(localStorage.getItem("dev-lang")==="ar"){location.replace("ar/");}}catch(e){}</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,7 +37,10 @@
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </nav>
-        <a class="top-cta" href="https://wa.me/201034551660" target="_blank" rel="noreferrer">WhatsApp <span class="arrow" aria-hidden="true">&#8599;</span></a>
+        <div class="top-actions">
+            <a class="lang" href="ar/" data-lang-link="ar" aria-label="التبديل للعربية" hreflang="ar"><span class="lang-on">EN</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-idle">عربي</span></a>
+            <a class="top-cta" href="https://wa.me/201034551660" target="_blank" rel="noreferrer">WhatsApp <span class="arrow" aria-hidden="true">&#8599;</span></a>
+        </div>
     </div>
 </header>
 
@@ -81,9 +87,11 @@
             <span class="project-type">Menu / Ordering / Cashier / Admin</span>
             <span class="project-year">2026</span>
         </div>
-        <a class="shot reveal" href="https://moftafa882006-png.github.io/hassona-menu/index.html" target="_blank" rel="noreferrer" aria-label="Open the Hassona Pizza menu">
-            <img src="hassona.jpg" width="780" height="720" alt="The Hassona Pizza menu page: a dark header with the shop name and phone number, then category tabs and rows of item photos.">
-        </a>
+        <figure class="frame frame--stage reveal">
+            <a class="frame-link" href="https://moftafa882006-png.github.io/hassona-menu/index.html" target="_blank" rel="noreferrer">
+                <div class="phone"><img src="hassona-phone.jpg" width="780" height="1688" alt="The Hassona Pizza menu page: a dark header with the shop name and phone number, then category tabs and rows of item photos."></div>
+            </a>
+        </figure>
         <div class="project-body reveal">
             <p class="project-what">A pizza shop that was taking orders in Instagram DMs and losing them in the feed. The customer now builds an order on the menu. It arrives on the cashier screen live, with a sound and a red bar, and the cashier confirms it in one tap. The owner edits items and prices from a separate admin page that customers never see.</p>
             <div class="project-side">
@@ -105,9 +113,12 @@
             <span class="project-type">Courses / Quizzes / Progress / Admin</span>
             <span class="project-year">2026</span>
         </div>
-        <a class="shot reveal" href="https://app.manhagy.workers.dev" target="_blank" rel="noreferrer" aria-label="Open Manhagy">
-            <img src="manhagy.jpg" width="1280" height="720" alt="The Manhagy home screen: a sidebar of courses on the right and cards for each subject with lesson counts and progress bars.">
-        </a>
+        <figure class="frame frame--desktop reveal">
+            <a class="frame-link" href="https://app.manhagy.workers.dev" target="_blank" rel="noreferrer">
+                <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-url">app.manhagy.workers.dev</span></div>
+                <div class="frame-body"><img src="manhagy.jpg" width="1264" height="720" alt="The Manhagy home screen: a sidebar of courses on the right and cards for each subject with lesson counts and progress bars."></div>
+            </a>
+        </figure>
         <div class="project-body reveal">
             <p class="project-what">A class that was revising from PDFs dropped in a WhatsApp group. Each subject now has its own section: recorded explanations, files, and a quiz that explains why every answer is right or wrong. Progress is kept per student, an account works on three devices, and the admin dashboard shows students, devices and attempts.</p>
             <div class="project-side">
@@ -129,9 +140,12 @@
             <span class="project-type">Stock / Daily accounts / Roles / Bot</span>
             <span class="project-year">2026</span>
         </div>
-        <a class="shot reveal" href="https://moftafa882006-png.github.io/warehouse-bot/" target="_blank" rel="noreferrer" aria-label="Open the warehouse platform">
-            <img src="warehouse.jpg" width="480" height="590" alt="The warehouse sign-in screen: a dark panel, a gold box icon, and fields for username and password.">
-        </a>
+        <figure class="frame frame--desktop reveal">
+            <a class="frame-link" href="https://moftafa882006-png.github.io/warehouse-bot/" target="_blank" rel="noreferrer">
+                <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-url">moftafa882006-png.github.io/warehouse-bot</span></div>
+                <div class="frame-body"><img src="warehouse.jpg" width="1264" height="720" alt="The warehouse sign-in screen: a dark panel, a gold box icon, and fields for username and password."></div>
+            </a>
+        </figure>
         <div class="project-body reveal">
             <p class="project-what">A barrel workshop that ran on paper: stock in one notebook, sales in another, wages in a third. One platform now holds stock, prices, the daily ledger, labour and net profit. Three roles each see only their own part, and a Telegram bot with a Google Sheet keeps the numbers in step every fifteen minutes.</p>
             <div class="project-side">
