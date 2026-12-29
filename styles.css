@@ -168,7 +168,7 @@ main { max-width: 1440px; margin: 0 auto; }
     margin: 26px 0 0;
     font-family: var(--serif);
     font-weight: 400;
-    font-size: clamp(50px, 13.2vw, 176px);
+    font-size: clamp(48px, 11.2vw, 142px);
     line-height: 0.9;
     letter-spacing: -0.028em;
 }
@@ -364,7 +364,7 @@ main { max-width: 1440px; margin: 0 auto; }
 @media (min-width: 768px) {
 :root { --pad: 40px; }
     .nav { display: flex; }
-    .hero { padding-top: 150px; padding-bottom: 88px; }
+    .hero { padding-top: 132px; padding-bottom: 80px; }
     .hero-foot { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 48px; margin-top: 56px; }
     .lede { font-size: 17px; line-height: 29px; }
     .hero-meta { margin-top: 72px; }
@@ -395,7 +395,7 @@ main { max-width: 1440px; margin: 0 auto; }
 
 @media (min-width: 1100px) {
 :root { --pad: 64px; }
-    .hero { padding-top: 176px; padding-bottom: 104px; }
+    .hero { padding-top: 152px; padding-bottom: 96px; }
     .top-inner { height: 68px; }
 }
 
@@ -419,7 +419,7 @@ html[dir="rtl"] .facts dt, html[dir="rtl"] .arrow-link, html[dir="rtl"] .btn, ht
 html[dir="rtl"] .top-cta, html[dir="rtl"] .lang, html[dir="rtl"] .hero-meta, html[dir="rtl"] .foot,
 html[dir="rtl"] .marquee-track span { font-size: 12px; line-height: 18px; }
 
-html[dir="rtl"] .h1 { font-size: clamp(44px, 11.4vw, 150px); line-height: 1.16; letter-spacing: 0; }
+html[dir="rtl"] .h1 { font-size: clamp(44px, 9.4vw, 122px); line-height: 1.16; letter-spacing: 0; }
 html[dir="rtl"] .h1 .line > span { padding-bottom: 0.18em; margin-bottom: -0.18em; }
 html[dir="rtl"] .h1 em { font-style: normal; color: var(--accent); }
 html[dir="rtl"] .huge { font-size: clamp(50px, 12.6vw, 150px); line-height: 1.08; letter-spacing: 0; }
@@ -437,7 +437,7 @@ html[dir="rtl"] .arrow { transform: scaleX(-1); }
 html[dir="rtl"] .arrow-link:hover .arrow, html[dir="rtl"] .btn:hover .arrow, html[dir="rtl"] .top-cta:hover .arrow { transform: scaleX(-1) translate(3px, -3px); }
 
 @media (min-width: 768px) {
-    html[dir="rtl"] .h1 { font-size: clamp(52px, 11.4vw, 150px); }
+    html[dir="rtl"] .h1 { font-size: clamp(50px, 9.6vw, 126px); }
 }
 
 @media (max-width: 767px) {
