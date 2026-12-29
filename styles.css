@@ -276,6 +276,11 @@ main { max-width: 1440px; margin: 0 auto; }
 .reveal.is-armed { opacity: 0; transform: translateY(20px); transition: opacity 800ms var(--ease), transform 800ms var(--ease); }
 .reveal.is-armed.is-in { opacity: 1; transform: none; }
 
+
+@media (max-width: 767px) {
+    .sec-note { grid-column: 1 / -1; grid-row: 3; text-align: left; margin-top: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .reveal.is-armed { opacity: 1; transform: none; transition: none; }
